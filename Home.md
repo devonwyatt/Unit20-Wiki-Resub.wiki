@@ -81,7 +81,7 @@ The performance impact of IT system management activities and tools is another f
 
 Finally, IT system managers must consider the impact on system availability. Activities and tools such as remote access and disaster recovery procedures can improve system availability, making it easier for staff to resolve issues remotely and recover quickly from disasters. However, neglecting critical maintenance tasks and backup procedures can result in extended downtime, which can have significant financial and reputational consequences for the company.
 
-In conclusion, IT system managers must evaluate each activity and tool used to manage and support the IT system based on their impact on security, usability, performance, and availability. By doing so, they can ensure that the system operates optimally and securely while minimizing downtime and maximizing productivity.
+In conclusion, you must evaluate each activity and tool used to manage and support the IT system based on their impact on security, usability, performance, and availability. By doing so, they can ensure that the system operates optimally and securely while minimizing downtime and maximizing productivity.
 
 ## System Management -
 

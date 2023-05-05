@@ -72,4 +72,3 @@ In Conclusion, managing user support requests involves the use of various tools 
 ## System Management -
 
 Systems management is the administration if the IT systems in a company/network or data centre.  System management maintains the IT functions that keep a business operational and running. Most business functions involve some sort of IT system. System management ensures that each component of a system is performing as expected so that a business can operate as expected. Good systems management allows businesses to be proactive, spending less time fixing problems and more time planning for the future and making improvements to the system. System management has become even more important as IT systems have only grown more complex over time. As a business grows and adopt new emerging technologies it must manage its IT systems more efficiently.
-

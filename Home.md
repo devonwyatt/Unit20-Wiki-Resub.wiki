@@ -1,17 +1,17 @@
 # Unit 20 A1
 ## In this Page
 
-[Support activities and tools ](https://github.com/devonwyatt/Unit20-Wiki/wiki#support-activities-and-tools--)
+[Support activities and tools ](https://github.com/devonwyatt/Unit20-Wiki-Resub/wiki#support-activities-and-tools--)
 
-[Day to day system management](https://github.com/devonwyatt/Unit20-Wiki/wiki#day-to-day-system-management--)
+[Day to day system management](https://github.com/devonwyatt/Unit20-Wiki-Resub/wiki#day-to-day-system-management--)
 
-[System Maintenance and disaster recovery procedures ](https://github.com/devonwyatt/Unit20-Wiki/wiki#system-maintenance-and-disaster-recovery-procedures--)
+[System Maintenance and disaster recovery procedures ](https://github.com/devonwyatt/Unit20-Wiki-Resub/wiki#system-maintenance-and-disaster-recovery-procedures--)
 
-[An explanation of the tools and activities involved in managing user support requests](https://github.com/devonwyatt/Unit20-Wiki/wiki#an-explanation-of-the-tools-and-activities-involved-in-managing-user-support-requests--)
+[An explanation of the tools and activities involved in managing user support requests](https://github.com/devonwyatt/Unit20-Wiki-Resub/wiki#an-explanation-of-the-tools-and-activities-involved-in-managing-user-support-requests--)
 
-[System Management ](https://github.com/devonwyatt/Unit20-Wiki/wiki#system-management--)
+[System Management ](https://github.com/devonwyatt/Unit20-Wiki-Resub/wiki#system-management--)
 
-## [Evaualtion](https://github.com/devonwyatt/Unit20-Wiki/wiki#Evaluation--)
+## [Evaualtion](https://github.com/devonwyatt/Unit20-Wiki-Resub/wiki#Evaluation--)
 
 ## Support activities and tools -
 

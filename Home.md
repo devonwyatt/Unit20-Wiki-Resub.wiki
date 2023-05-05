@@ -11,6 +11,7 @@
 
 [System Management ](https://github.com/devonwyatt/Unit20-Wiki/wiki#system-management--)
 
+## ** [Evaualtion](https://github.com/devonwyatt/Unit20-Wiki/wikit#Evaluation--)**
 
 ## Support activities and tools -
 
@@ -68,6 +69,20 @@ Managing user support requests involves the use of various tools and activities 
 * Feedback and continuous improvement – this involves collecting feedback on the support process and using it to further improve the quality of the process. Through this feature the quality of the It support only increases which is a good thing for both sides. This process helps identify areas for improvement and any problems that might be in the service.
 
 In Conclusion, managing user support requests involves the use of various tools and activities, such as help desk software, ticket management, remote support and feedback and continuous improvement. These tools and activities help IT staff to resolve user issues quickly and efficiently, improve user satisfaction, and optimize support efficiency.
+
+## Evaluation
+
+One of the most important things to consider when disusing It system management activities and tools is their impact. Their impact on System security is that all the activates and tool mentioned have a role to play in ensuring that an It system is safe and secure, and that any problems/Vulnerabilities are quickly identified and solved. Regular system monitoring, patch management, and end-point management are very important in ensuring system security. Neglecting any of these activates can result in security breaches that can have dire consequences for the company. Failure to do regular system monitoring could lead to data breaches, theft of sensitive information or system damage. This is because regular monitoring of a system detects potential security incidents or threats in real time. It detects anomalous activity such as failed login attempts, unusual traffic patterns, or unauthorized access attempts. If left undetected these breaches could lead to the previous mentioned consequenses.
+
+including data breaches, financial losses, and reputational damage.
+
+Another critical factor to consider is the impact on system usability. While IT system management tools and activities are essential for ensuring system security, they can also impact system usability. For example, strict permission and access control policies can prevent some users from accessing the parts of the system they need to perform their jobs effectively. Likewise, overly aggressive system monitoring can result in too many alerts and false positives that can make it challenging to identify and resolve genuine issues. Therefore, IT system managers must strike a balance between security and usability to ensure that the system functions optimally.
+
+The performance impact of IT system management activities and tools is another factor to consider. Some tools, such as performance monitoring software and virtualization tools, can improve system performance and reduce hardware costs. On the other hand, overly aggressive system monitoring and overly restrictive access control policies can impact system performance negatively. Therefore, IT system managers must evaluate the performance impact of each tool and activity to ensure that the system performs optimally.
+
+Finally, IT system managers must consider the impact on system availability. Activities and tools such as remote access and disaster recovery procedures can improve system availability, making it easier for staff to resolve issues remotely and recover quickly from disasters. However, neglecting critical maintenance tasks and backup procedures can result in extended downtime, which can have significant financial and reputational consequences for the company.
+
+In conclusion, IT system managers must evaluate each activity and tool used to manage and support the IT system based on their impact on security, usability, performance, and availability. By doing so, they can ensure that the system operates optimally and securely while minimizing downtime and maximizing productivity.
 
 ## System Management -
 
